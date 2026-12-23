@@ -1,0 +1,14 @@
+typescript -> code
+  npx tsc -> daalni 
+  code run ->
+
+HOt Module Reloading -->
+
+JSX vs Html
+
+1. We cannat Use Class we have to use className
+2. JSX We Need to utilize Camale Casing 
+3. Where Ever we use {} (paranthesis) wha pe javascript likh rhe hai 
+4. A js funtion which return us a jsx is called component
+5. A normal javascript can return a jsx 
+6. jsx is a combination of html and javascript
