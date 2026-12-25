@@ -12,3 +12,24 @@ JSX vs Html
 4. A js funtion which return us a jsx is called component
 5. A normal javascript can return a jsx 
 6. jsx is a combination of html and javascript
+
+2 Ways to export ES6 file system 
+1. Default export 
+  a. in one file only and only 1 default export can be there.
+  b. the imported name can chnge and has to be imported without {}
+
+2. Named export
+ a. in one file we  can have multiple named export 
+ b. over here the name has to be exactly same and it is imported with {}
+
+can named and default exist together ????
+YES 
+
+Props -> datatypes???
+1. Number
+2. Boolean 
+3. String
+4. Arrays
+5. Objects 
+6. Functions
+7. Components
